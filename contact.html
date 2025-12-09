@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page de contact</title>
+    <link rel="shortcut icon" href="book.ico" type="image/book-ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section class="container-contact">
+         <div class="contact-content">
+            <h2>Contactez-nous</h2> 
+            <hr> 
+            <p>Nous sommes a votre écoute,pour toute question,suggestion ou commande spéciale</p>
+         </div>
+    </section>
+    <main id="formulaire">
+        <h3>Formulaire de Contact</h3>
+        <div class="box_card_formulaire">
+          <div class="formulaire-content">
+            <label for="nom">Nom* 
+            </label>
+            <input type="text" id="nom" >
+            <label for="email">Email*   
+            </label>
+            <input type="email" id="email">
+            <label for="téléphone"> téléphone
+            </label>
+            <input type="tel" id="téléphone">
+            <label for="liste-deroulante"> sujet*
+            </label>
+             <select id="liste-deroulante">
+                    <option value="choix1"> choissisez un sujet</option>
+                    <option value="choix2">Demande d'informations</option>
+                    <option value="choix3">Commande spéciale</option>
+                    <option value="choix4">Evénements</option>
+                    <option value="choix5">Suggestion</option>
+                    <option value="choix6">Autres</option>
+                </select>
+            <label for="zone-texte">Message*
+            </label>
+              <textarea  id="zone-texte"  cols="10" rows="12"></textarea> 
+            <div class="container_checkbox">
+             <div class="checkbox">
+              <label  for="checkbox1">
+              </label>
+              <input type="checkbox" name="newsletter" id="checkbox1"><span>Je souhaite m'inscrire a la newsletter</span> <br>
+             </div>
+             <div class="checkbox">
+              <label  for="checkbox2">
+              </label>
+              <input type="checkbox" name="newsletter" id="checkbox2"><span>J'accepte la politique de confidentialité*</span> <br>
+             </div>
+            </div>
+          <div class="container_button">
+          <button id="texte_button">
+                Envoyer
+         </button>
+        </div>
+         </div>
+        </div>
+    </main>
+    
+</body>
+</html>
